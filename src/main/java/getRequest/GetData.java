@@ -16,6 +16,7 @@ public class GetData {
 	public static void getBody()
 	{
 		RestAssured.given().header("x-api-key","reqres-free-v1");
+		System.out.println("Body Is as Follows\n");
 		System.out.println("Status Code Is"+resp.asString());
 	}
 	
